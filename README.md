@@ -23,6 +23,17 @@
 - 🖥️ **Cross-Platform**: Runs on macOS, Linux and Windows
 - ♻️ **Live Reload**: `tunn reload` (or `SIGHUP` on macOS/Linux) re-reads `~/.tunnrc` and applies changes without disturbing unaffected tunnels
 
+## Alternatives
+
+| App | Issues |
+|-----|--------|
+| **Core Tunnel** | Free version is good, $10 for full version, closed source |
+| **Secure Pipes** | Abandoned |
+| **Termius** | Overkill for simple tunnels |
+| **[ssh-tunnel-manager](https://github.com/0fuz/ssh-tunnel-manager)** | Free, open, runs in the macOS menu bar (macOS only) |
+
+`tunn` is free, open source, and runs the same on macOS, Linux and Windows. Your tunnels live in one text file you can keep in version control.
+
 
 
 ![Screencast from 2025-09-23 22-19-13 (online-video-cutter com)](https://github.com/user-attachments/assets/dbce86b1-c40c-47b9-a89c-6e188ad6e4ee)
